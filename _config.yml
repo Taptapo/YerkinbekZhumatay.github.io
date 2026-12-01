@@ -8,15 +8,14 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+site_theme               : "default"
+title                    : "Zhumatay Yerkinbek"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+name                     : &name "Zhumatay Yerkinbek"
+description              : &description "Robotics and embedded systems projects, KBTU"
+url                      : https://YerkinbekZhumatay.github.io
+baseurl                  : ""
+repository               : "YerkinbekZhumatay/YerkinbekZhumatay.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,64 +23,62 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  name             : "Zhumatay Yerkinbek"
+  pronouns         :
+  bio              : "3rd-year student at KBTU. Robotics, embedded systems, UAVs."
+  location         : "Almaty, Kazakhstan"
+  employer         : "Kazakh-British Technical University (KBTU)"
+  uri              :
+  email            : "твой_email@example.com"
 
-  # Academic websites
-  academia         : # URL
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-  inspire-hep      : # URL
-  impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
-  semantic         : # URL
-  ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
-  scopus           : # URL
-  zotero           : # URL
-
+  # Academic websites (очисти всё, что осталось от шаблона)
+  academia         :
+  arxiv            :
+  googlescholar    :
+  inspire-hep      :
+  impactstory      :
+  orcid            :
+  semantic         :
+  ssrn             :
+  pubmed           :
+  researchgate     :
+  scopus           :
+  zotero           :
 
   # Repositories and software development
-  bitbucket        : # Username - Update with your username on the site
-  codepen          : # Username
-  dribbble         : # Username
-  github           : "academicpages"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  github           : "YerkinbekZhumatay"
+  kaggle           :
+  stackoverflow    :
 
   # Social media
-  artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
-  facebook         : # Username
-  flickr           : # Username
-  foursquare       : # Username
-  goodreads        : # Username
-  google_plus      : # Username
-  keybase          : # Username
-  instagram        : # Username
-  lastfm           : # Username
-  linkedin         : # Username
-  mastodon         : # URL
-  medium           : # URL
-  pinterest        : # Username
-  soundcloud       : # Username
-  steam            : # Username
-  telegram         : # URL
-  tumblr           : # Username
-  twitter          : # Username for X / Twitter
-  vine             : # Username
-  weibo            : # Username
-  wikipedia        : # Username
-  xing             : # Username
-  youtube          : # Username
-  zhihu            : # Username
-
+  artstation       :
+  bluesky          :
+  facebook         :
+  flickr           :
+  foursquare       :
+  goodreads        :
+  google_plus      :
+  keybase          :
+  instagram        :
+  lastfm           :
+  linkedin         : "твой-username-в-linkedin"
+  mastodon         :
+  medium           :
+  pinterest        :
+  soundcloud       :
+  steam            :
+  telegram         : "https://t.me/твой_username"
+  tumblr           :
+  twitter          :
+  vine             :
+  weibo            :
+  wikipedia        :
+  xing             :
+  youtube          :
+  zhihu            :
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   books:
@@ -300,7 +297,50 @@ sass:
 
 
 # Outputting
-permalink: /:categories/:title/
+---
+permalink: /
+title: "Zhumatay Yerkinbek"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+## 👋 Hi, I'm Zhumatay!
+
+I am a third-year student at the Kazakh-British Technical University
+(KBTU) in Almaty, Kazakhstan. I am interested in robotics, embedded
+systems and unmanned vehicles, and I enjoy building devices that sense
+their surroundings and act on them.
+
+## ✅ Projects
+
+- **Smart traffic light for minor roads.** A traffic light that reacts
+  to object detection: it switches only when a vehicle or pedestrian is
+  detected on a secondary road, so traffic on the main road is not
+  stopped without need. *[Add: sensors or camera, controller, language.]*
+- **Wi-Fi robot controlled from a phone app.** A mobile robot that is
+  driven through a smartphone application over a Wi-Fi connection.
+  *[Add: microcontroller, app tool, what the robot can do.]*
+
+## 🔧 Current Work
+
+- **Rover.** My team has started building a rover platform. I am
+  responsible for the electrical part: wiring and connecting the
+  components (motors, controller, power supply and sensors).
+- **Fixed-wing drone.** In parallel, we are developing an airplane-type
+  UAV. I work on the 3D modeling of the airframe.
+
+## 🔭 What Comes Next
+
+I want to bring these projects together: autonomous navigation for the
+rover and a stable, controllable flight system for the drone. In the
+long run, I would like to work on autonomous robotic systems that
+operate reliably in real environments.
+
+## 📬 Contact
+
+Email: y_zhumatay@kbtu.kz · GitHub: https://github.com/Taptapo · LinkedIn:  · Telegram: @yeradbl
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
 timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
